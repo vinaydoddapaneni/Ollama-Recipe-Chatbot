@@ -1,0 +1,39 @@
+# ---- Python ----
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+# ---- Virtual Environments ----
+venv/
+env/
+.venv/
+
+# ---- Streamlit & FastAPI ----
+# Cache files
+.streamlit/
+*.db
+
+# ---- OS Files ----
+.DS_Store
+Thumbs.db
+
+# ---- IDE / Editor Files ----
+.vscode/
+.idea/
+
+# ---- Build / Distribution ----
+dist/
+build/
+*.egg-info/
+
+# ---- Environment / Secrets ----
+*.env
+.env.*
+*.ini
+
+# ---- Temporary Files ----
+*.tmp
+*.temp
+*~

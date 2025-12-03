@@ -1,0 +1,42 @@
+[
+  {
+    "ingredients": "egg, onion",
+    "recipe": "Egg Onion Omelette: Beat eggs, mix chopped onions, salt, and green chilies. Heat oil and fry both sides."
+  },
+  {
+    "ingredients": "tomato, rice",
+    "recipe": "Tomato Rice: Cook rice, prepare a tomato masala with onions, tomatoes, spices. Mix together for a tangy meal."
+  },
+  {
+    "ingredients": "potato",
+    "recipe": "Aloo Fry: Slice potatoes, add turmeric, chili powder, salt, and shallow fry until crispy."
+  },
+  {
+    "ingredients": "chicken, chili, garlic",
+    "recipe": "Garlic Chili Chicken: Marinate chicken with garlic, chili paste, soy sauce. Fry and finish with spring onions."
+  },
+  {
+    "ingredients": "milk, sugar, rice",
+    "recipe": "Kheer: Boil milk, add rice, simmer until soft. Add sugar, cardamom and cook until creamy."
+  },
+  {
+    "ingredients": "egg, bread",
+    "recipe": "Bread Omelette: Beat eggs with salt and pepper, pour onto pan, place bread slices, cook lightly on both sides."
+  },
+  {
+    "ingredients": "onion, tomato, capsicum",
+    "recipe": "Veg Curry: Fry onions, add tomatoes, capsicum, spices. Add little water and simmer."
+  },
+  {
+    "ingredients": "rice, vegetables",
+    "recipe": "Veg Fried Rice: Fry vegetables, add cooked rice, mix with soy sauce, garlic, pepper."
+  },
+  {
+    "ingredients": "pasta, tomato",
+    "recipe": "Tomato Pasta: Boil pasta, make tomato garlic sauce, mix and add cheese."
+  },
+  {
+    "ingredients": "dal, spinach",
+    "recipe": "Palak Dal: Cook dal with turmeric. Add spinach, garlic tadka and simmer."
+  }
+]
